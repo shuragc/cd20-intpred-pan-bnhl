@@ -1,0 +1,63 @@
+{
+  "title": "CD20-IntPred: Stoichiometric Transcriptomic Prediction of CD20 Internalization and Anti-CD20 Efficacy Across B-Cell Lymphomas",
+  "upload_type": "software",
+  "description": "Probe-audited stoichiometric (FCGR2B/MS4A1) and cohort-free single-sample transcriptomic framework predicting Type I anti-CD20 (rituximab) internalization resistance and precision obinutuzumab/BI-1206 allocation across 28 public cohorts (N=4,853 bulk/sorted samples + 9,973 single cells) spanning eight mature B-cell lymphoma entities (DLBCL, FL, MCL, MZL, WM/LPL, Burkitt lymphoma, and CLL).",
+  "creators": [
+    {
+      "name": "Guo, Chao",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital",
+      "orcid": "0000-0003-3729-4594"
+    },
+    {
+      "name": "Gao, Ya-yue",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Ju, Qian-qian",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Wang, Min",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Liu, Zi-xian",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Huang, Yuan",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Huang, Li-ling",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Qiu, Yu",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Wang, Jing-ya",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Li, Yang",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Zhang, Chun-xia",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Gong, Ming",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Li, Zhen-ling",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    }
+  ],
+  "access_right": "open",
+  "version": "1.0.0",
+  "license": "mit"
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.gh-zenodo.json
+data/raw/
+data/processed/clean_*.csv
+*.part
+.chunks_*/
+.DS_Store
+Thumbs.db
+# Added by gh-zenodo (keep secrets and local state out of git)
+.env
+.env.*

@@ -1,0 +1,5 @@
+stratum,n_Rituximab,PFS_3yr_Rituximab,n_Obinutuzumab,PFS_3yr_Obinutuzumab,Delta_3yr_PFS_pct,NNT_Obinutuzumab,logrank_P
+All GOYA Patients,272,69.9,281,72.2,2.3,43.6,0.6404186717265601
+Low CD20-IRS_Bpure (<Median),137,74.6,139,73.9,-0.7,,0.46895136119348435
+High CD20-IRS_Bpure (>=Median),135,65.4,142,70.8,5.4,18.4,0.17124261328724427
+Top Tertile CD20-IRS_Bpure,91,66.9,94,73.7,6.7,14.8,0.176653520912405

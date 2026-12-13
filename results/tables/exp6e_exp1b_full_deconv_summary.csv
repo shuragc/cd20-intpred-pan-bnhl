@@ -1,0 +1,6 @@
+estimator,mean_r,sd_r,min_r,max_r,wins_vs_raw_of_50,wilcoxon_p_vs_raw
+Raw Bulk FCGR2B,0.9279,0.0151,0.8874,0.9588,,
+NNLS Residualized FCGR2B_Bpure,0.8731,0.028,0.7842,0.9256,0.0,1.7763568394002505e-15
+Linear B-Purity FCGR2B_LinBpure,0.9663,0.0094,0.9417,0.9809,49.0,8.881784197001252e-15
+Raw Stoichiometric log2(FCGR2B/MS4A1),0.9915,0.0037,0.9823,0.9961,50.0,1.7763568394002505e-15
+Residualized Stoichiometric log2(FCGR2B_Bpure/MS4A1),0.9755,0.0078,0.9568,0.9885,50.0,1.7763568394002505e-15
