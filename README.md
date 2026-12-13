@@ -10,7 +10,7 @@ Reproducible analysis code, probe-audited gene modules, frozen GOYA-trained mode
 > **Stoichiometric Transcriptomic Prediction of CD20 Internalization and Anti-CD20 Efficacy Across B-Cell Lymphomas**  
 > Chao Guo*, Ya-yue Gao, Qian-qian Ju, Min Wang, Zi-xian Liu, Yuan Huang, Li-ling Huang, Yu Qiu, Jing-ya Wang, Yang Li, Chun-xia Zhang, Ming Gong, and Zhen-ling Li  
 > Department of Hematology, China-Japan Friendship Hospital, Beijing, China  
-> Correspondence: guochao@zryhyy.org.cn
+> Correspondence: guochao@cjfh.org.cn | ORCID: [0000-0003-3729-4594](https://orcid.org/0000-0003-3729-4594)
 
 ## Overview
 
